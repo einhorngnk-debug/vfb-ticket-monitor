@@ -1,9 +1,16 @@
 {
+  "SV 07 Elversberg - VfB Stuttgart": {
+    "eventId": "270",
+    "title": "SV 07 Elversberg - VfB Stuttgart",
+    "status": "Haupttribünen Tickets verfügbar",
+    "pageUrl": "https://tickets.vfb.de/shops/103/events/2901",
+    "checkedAt": "2026-12-04T06:57:18.728Z"
+  },
   "RB Leipzig - VfB Stuttgart": {
     "eventId": "270",
     "title": "RB Leipzig - VfB Stuttgart",
     "status": "Tickets verfügbar",
     "pageUrl": "https://tickets.vfb.de/shops/103/events/2916",
-    "checkedAt": "2026-12-03T08:48:40.203Z"
+    "checkedAt": "2026-12-04T06:57:18.729Z"
   }
 }
